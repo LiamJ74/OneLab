@@ -1,0 +1,378 @@
+<resources>
+    <string name="pass_through_charging_tile">Alimentation directe</string>
+    <string name="xposed_description">Extensions de fonctionnalités One UI et adaptation d’applis aux écrans pliants pour appareils Samsung</string>
+
+    <!-- Actions communes -->
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_apply">Appliquer</string>
+    <string name="action_save">Enregistrer</string>
+    <string name="action_clear">Effacer</string>
+    <string name="action_got_it">Compris</string>
+    <string name="action_back">Retour</string>
+    <string name="action_search">Rechercher</string>
+    <string name="action_help">Aide</string>
+    <string name="action_sort">Trier</string>
+    <string name="action_close_search">Fermer la recherche</string>
+    <string name="action_select_all">Tout sélectionner</string>
+    <string name="action_reset_default">Réinitialiser</string>
+    <string name="action_refresh_status">Actualiser l’état</string>
+
+    <!-- États et messages communs -->
+    <string name="status_default">Par défaut</string>
+    <string name="state_on">Activé</string>
+    <string name="state_off">Désactivé</string>
+    <string name="range_separator">à</string>
+    <string name="toast_saved_reopen_app">Enregistré. Rouvrez l’appli pour appliquer.</string>
+    <string name="toast_saved_reboot_required">Enregistré. Prend effet après un redémarrage.</string>
+    <string name="toast_save_failed_permission">Échec de l’enregistrement. Accordez WRITE_SECURE_SETTINGS ou l’accès root.</string>
+    <string name="toast_write_failed_root">Échec de l’écriture. Vérifiez l’accès root.</string>
+    <string name="toast_write_failed_root_permission">Échec de l’écriture. Accordez l’accès root.</string>
+    <string name="toast_action_failed_root">Échec de l’action. L’accès root est requis.</string>
+
+    <!-- Accueil et navigation -->
+    <string name="home_subtitle">Réglages et correctifs de comportement pour One UI</string>
+    <string name="back_again_to_exit">Appuyez à nouveau sur Retour pour quitter</string>
+    <string name="appearance_settings">Apparence</string>
+    <string name="appearance_page_summary">Choisissez le thème d’affichage de OneLab.</string>
+    <string name="donation_entry_title">Soutenir OneLab</string>
+    <string name="donation_entry_summary">Faire un don volontaire pour soutenir le développement et la maintenance</string>
+    <string name="donation_page_title">Soutenir OneLab</string>
+    <string name="donation_page_summary">Merci de soutenir OneLab.</string>
+    <string name="donation_thanks_title">Merci pour votre soutien</string>
+    <string name="donation_introduction">OneLab restera toujours gratuit. S’il vous a été utile, vous pouvez, si vous le souhaitez, soutenir la poursuite de son développement et de sa maintenance.</string>
+    <string name="donation_qr_description">Code de don WeChat de OneLab</string>
+    <string name="donation_scan_hint">Scannez avec WeChat, ou enregistrez l’image puis ouvrez-la depuis l’album dans le scanner WeChat.</string>
+    <string name="donation_save_action">Enregistrer le code de don</string>
+    <string name="donation_saved">Code de don enregistré dans %1$s</string>
+    <string name="donation_save_failed">Impossible d’enregistrer le code de don</string>
+    <string name="donation_disclaimer">Les dons sont entièrement volontaires. Ils ne débloquent aucune fonctionnalité supplémentaire et n’influent pas sur l’assistance.</string>
+    <string name="theme_title">Thème</string>
+    <string name="theme_system">Suivre le système</string>
+    <string name="theme_system_summary">Utiliser le réglage actuel du mode sombre du téléphone</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_light_summary">Toujours utiliser l’interface claire</string>
+    <string name="theme_dark">Sombre</string>
+    <string name="theme_dark_summary">Toujours utiliser l’interface sombre</string>
+    <string name="language_title">Langue</string>
+    <string name="language_summary">Choisissez la langue de OneLab dans les paramètres du système.</string>
+    <string name="language_settings_unavailable">Le réglage de la langue par appli n’est pas disponible sur cet appareil</string>
+    <string name="menu_collapse">Réduire le menu</string>
+    <string name="menu_expand">Développer le menu</string>
+    <string name="large_screen_prompt_title">Sélectionnez une fonctionnalité</string>
+    <string name="large_screen_prompt_summary">Choisissez un élément à ouvrir dans le menu de gauche</string>
+
+    <string name="section_network">Réseau et connexion</string>
+    <string name="section_network_summary">Maintien du portail captif et tests de connexion</string>
+    <string name="section_performance">Performances et température</string>
+    <string name="section_performance_summary">Vitesse de traitement, stabilité des images (SIOP)</string>
+    <string name="section_system_ui">Interface système</string>
+    <string name="section_system_ui_summary">Options cachées des fenêtres et de l’interface système</string>
+    <string name="section_apps">Applications</string>
+    <string name="section_apps_summary">Extensions de fonctionnalités des applis</string>
+    <string name="section_experiments">Expérimental</string>
+
+    <string name="connectivity_labs_zh_cn">Activer le chinois simplifié dans Connectivity Labs</string>
+    <string name="page_performance_summary">Vitesse de traitement et contrôles thermiques cachés.</string>
+    <string name="page_system_ui_summary">Fonctionnalités des fenêtres système et de SystemUI.</string>
+    <string name="recents_layout_title">Animation des applis récentes</string>
+    <string name="recents_layout_summary">Choisir un style d’applis récentes distinct pour l’écran principal et l’écran externe</string>
+    <string name="recents_layout_enable_title">Dispositions indépendantes par écran</string>
+    <string name="recents_layout_enable_summary">Les changements de Home Up ne s’appliquent qu’à l’écran utilisé</string>
+    <string name="recents_layout_main_display">Écran principal</string>
+    <string name="recents_layout_cover_display">Écran externe</string>
+    <string name="recents_layout_pending_home_up">En attente de Home Up</string>
+    <string name="recents_layout_list">Liste (expérimental)</string>
+    <string name="recents_layout_grid">Grille</string>
+    <string name="recents_layout_stack">Pile (expérimental)</string>
+    <string name="recents_layout_vertical">Liste verticale</string>
+    <string name="recents_layout_slim">Liste compacte</string>
+    <string name="recents_layout_tilt_stack">Pile inclinée</string>
+    <string name="page_apps_summary">Extensions de fonctionnalités des applis.</string>
+    <string name="page_experiments_summary">À des fins de test uniquement, résultats non garantis</string>
+
+    <!-- Sélecteur d’applis -->
+    <string name="app_picker_title">Sélectionner une appli</string>
+    <string name="app_picker_select">Sélectionner des applis</string>
+    <string name="app_picker_search_hint">Rechercher des applis</string>
+    <string name="app_picker_loading">Chargement des applis…</string>
+    <string name="app_picker_empty">Aucune appli trouvée</string>
+    <plurals name="app_picker_selected">
+        <item quantity="one">%d appli sélectionnée</item>
+        <item quantity="many">%d applis sélectionnées</item>
+        <item quantity="other">%d applis sélectionnées</item>
+    </plurals>
+    <string name="sort_by_name">Trier par nom</string>
+    <string name="sort_by_install_date">Trier par date d’installation</string>
+    <string name="sort_by_update_date">Trier par date de mise à jour</string>
+    <string name="sort_descending">Ordre décroissant</string>
+
+    <!-- Réseau -->
+    <string name="captive_keeper_title">Maintien du portail captif</string>
+    <string name="captive_keeper_never_close">Ne jamais fermer automatiquement</string>
+    <string name="captive_keeper_seconds">%1$d s</string>
+
+    <!-- Applications -->
+    <string name="split_view_labs_hint">Pour que cela prenne effet, activez l’option dans Fonctions avancées › Labs › Affichage fractionné des applis (App split view)</string>
+    <string name="ctrip_split_title">Affichage fractionné de Ctrip</string>
+    <string name="meituan_split_title">Affichage fractionné de Meituan</string>
+    <string name="umetrip_split_title">Affichage fractionné d’Umetrip</string>
+    <string name="zhuanzhuan_split_title">Affichage fractionné de Zhuanzhuan</string>
+    <string name="tongcheng_split_title">Affichage fractionné de Tongcheng Travel</string>
+    <string name="tongcheng_split_summary">Débloque toutes les capacités d’affichage en volets de l’appli</string>
+    <string name="xiaomi_shop_fold_title">Xiaomi Store sur écran pliant</string>
+    <string name="baidu_fold_title">Baidu sur écran pliant</string>
+    <string name="kuaishou_large_screen_title">Kuaishou sur grand écran</string>
+    <string name="bili_fold_title">Bilibili sur écran pliant</string>
+    <string name="bili_fold_native">Disposition grand écran native de Bilibili</string>
+    <string name="bili_fold_tablet">Utiliser la disposition tablette</string>
+    <string name="bili_in_fold_native">Disposition grand écran native de Bilibili International</string>
+    <string name="xhs_fold_title">Xiaohongshu sur écran pliant</string>
+    <string name="xhs_fold_home">Activer le fil d’accueil sur quatre colonnes</string>
+    <string name="xhs_fold_video">Activer la nouvelle disposition des publications vidéo</string>
+    <string name="instagram_fold_title">Instagram sur écran pliant</string>
+    <string name="instagram_two_pane_comments">Activer les commentaires latéraux d’Instagram</string>
+    <string name="tiktok_fold_title">TikTok sur écran pliant</string>
+    <string name="tiktok_side_comments">Activer les commentaires latéraux de TikTok</string>
+    <string name="tiktok_live_multi_screen">Empêcher le panneau des lives TikTok de masquer la vidéo</string>
+    <string name="tiktok_landscape_only">Fonctionne uniquement en mode paysage</string>
+    <string name="tiktok_portrait_large_screen">Autoriser les commentaires latéraux de TikTok en mode portrait</string>
+    <string name="netease_fold_title">NetEase Cloud Music sur écran pliant</string>
+    <string name="netease_half_fold_player">Activer le lecteur semi-plié de NetEase Cloud Music</string>
+    <string name="netease_half_fold_player_summary">Utiliser le lecteur intégré à l’appli lorsqu’un Samsung Fold est à moitié ouvert</string>
+    <string name="gallery_labs_title">Afficher les Labs développeur de Galerie</string>
+    <string name="gallery_labs_summary">Gallery Labs apparaît dans les paramètres de Galerie</string>
+    <string name="gallery_labs_zh_cn">Activer la traduction en chinois simplifié de Gallery Labs</string>
+
+    <!-- Gestion des fenêtres -->
+    <string name="freeform_bounds_title">Mémoriser la position des fenêtres contextuelles</string>
+    <string name="freeform_bounds_summary">Restaure les fenêtres contextuelles à leur dernière position et taille lorsque c’est possible.</string>
+
+    <!-- Écran externe -->
+    <string name="cover_outer_system_title">Utiliser l’écran externe complet une fois déplié</string>
+    <string name="cover_outer_system_switching">Passage à l’écran externe…</string>
+    <string name="cover_outer_system_restoring">Retour à l’écran principal…</string>
+    <string name="cover_outer_system_switch_failed">Échec du basculement. Vérifiez l’accès root</string>
+    <string name="cover_outer_system_unsupported">Cet appareil ne prend pas en charge le basculement complet vers l’écran externe</string>
+    <string name="cover_outer_system_state_unavailable">Cet appareil ne propose pas d’état « écran externe complet », ou l’accès root n’a pas été accordé</string>
+    <string name="cover_outer_system_state_unreadable">Impossible de lire l’état de l’appareil. Vérifiez l’accès root</string>
+    <string name="cover_outer_system_state_outer">Actuellement : le système complet s’affiche sur l’écran externe</string>
+    <string name="cover_outer_system_state_inner">Actuellement : le système s’affiche sur l’écran principal</string>
+    <string name="cover_content_title">Contenu de l’écran externe (deux écrans simultanés)</string>
+    <string name="cover_content_checking">Vérification de la disponibilité de l’écran externe…</string>
+    <string name="cover_mode_clock">Horloge</string>
+    <string name="cover_mode_clock_summary">Afficher l’heure et la date sur l’écran externe</string>
+    <string name="cover_mode_text">Texte</string>
+    <string name="cover_mode_text_summary">Afficher un texte personnalisé sur l’écran externe</string>
+    <string name="cover_mode_image">Image</string>
+    <string name="cover_mode_image_summary">Afficher l’image sélectionnée sur l’écran externe</string>
+    <string name="cover_content_edit">Définir le texte / choisir l’image</string>
+    <string name="cover_content_start">Allumer l’écran externe</string>
+    <string name="cover_content_stop">Arrêter</string>
+    <string name="cover_text_dialog_title">Texte de l’écran externe</string>
+    <string name="cover_image_picker_unavailable">Impossible d’ouvrir le sélecteur d’images</string>
+    <string name="cover_presentation_unavailable">Affichage sur l’écran externe indisponible (aucune zone d’affichage arrière trouvée)</string>
+    <string name="cover_presentation_start_failed">Échec du démarrage de l’affichage sur l’écran externe : %1$s</string>
+    <string name="cover_presentation_unsupported">Cet appareil ne prend pas en charge l’affichage sur l’écran externe</string>
+    <string name="cover_presentation_status">Indisponible pour le moment (état : %1$s)</string>
+
+    <!-- Rejet tactile des bords de l’écran externe -->
+    <string name="cover_edge_title">Rejet tactile des bords de l’écran externe</string>
+    <string name="cover_edge_page_summary">Réglez les zones insensibles au toucher de chaque côté de l’écran externe lorsque l’appareil est plié.</string>
+    <string name="cover_edge_enable">Activer le rejet tactile des bords de l’écran externe</string>
+    <string name="cover_edge_enable_summary">La désactivation rétablit les réglages tactiles d’avant la modification</string>
+    <string name="cover_edge_width">Largeur des bords</string>
+
+    <!-- Fréquence de rafraîchissement -->
+    <string name="refresh_rate_title">Fréquence de rafraîchissement par appli</string>
+    <plurals name="refresh_rate_batch_action">
+        <item quantity="one">Définir la règle pour %d appli</item>
+        <item quantity="many">Définir la règle pour %d applis</item>
+        <item quantity="other">Définir la règle pour %d applis</item>
+    </plurals>
+    <string name="refresh_rate_status_adaptive">Débloqué · Adaptatif</string>
+    <string name="refresh_rate_status_fixed_max">Débloqué · Fixé au maximum</string>
+    <string name="refresh_rate_status_fixed">Débloqué · Fixé à %1$.0f Hz</string>
+    <string name="refresh_rate_status_range">Débloqué · %1$.0f-%2$.0f Hz</string>
+    <string name="refresh_rate_unlock">Lever la restriction Samsung sur les fréquences élevées</string>
+    <string name="refresh_rate_unlock_summary">Contourne uniquement la liste de blocage Samsung des fréquences élevées pour cette appli ; les autres règles de compatibilité restent actives.</string>
+    <string name="refresh_rate_behavior">Comportement du rafraîchissement</string>
+    <string name="refresh_rate_mode_adaptive">Suivre dynamiquement l’appli et le système</string>
+    <string name="refresh_rate_mode_adaptive_summary">Recommandé. Alterne entre les paliers disponibles selon le contenu et la consommation.</string>
+    <string name="refresh_rate_mode_fixed">Fréquence fixe</string>
+    <string name="refresh_rate_mode_fixed_summary">Verrouille la fréquence physique : stable, mais consomme davantage.</string>
+    <string name="refresh_rate_mode_range">Plage dynamique personnalisée</string>
+    <string name="refresh_rate_mode_range_summary">Varie uniquement dans la plage définie, en conservant LTPO/VRR si possible.</string>
+    <string name="refresh_rate_fixed_at">Fixée à</string>
+    <string name="refresh_rate_batch_message">L’application de ce réglage remplace la règle de fréquence existante de toutes les applis sélectionnées.</string>
+    <string name="refresh_rate_single_message">Désactiver le déblocage rétablit la règle de fréquence par défaut du système pour cette appli.</string>
+    <string name="refresh_rate_invalid">Saisissez une fréquence comprise entre 1 et 240</string>
+    <string name="refresh_rate_invalid_range">Saisissez des fréquences minimale et maximale valides</string>
+    <string name="refresh_rate_screen_range_title">Plage de fréquence des écrans principal et externe</string>
+    <string name="refresh_rate_screen_inner">Écran principal</string>
+    <string name="refresh_rate_screen_outer">Écran externe</string>
+    <string name="refresh_rate_screen_limit_switch">Limiter la plage de fréquence</string>
+    <string name="refresh_rate_screen_follow_system">Suivre le système</string>
+    <string name="refresh_rate_screen_min">Fréquence minimale</string>
+    <string name="refresh_rate_screen_max">Fréquence maximale</string>
+
+    <!-- Proportions de l’affichage fractionné -->
+    <string name="split_ratio_title">Proportions de l’affichage fractionné</string>
+    <string name="split_ratio_list_not_synced">La liste Samsung des applis en affichage fractionné n’est pas encore synchronisée. Redémarrez l’appareil et réessayez</string>
+    <plurals name="split_ratio_batch_action">
+        <item quantity="one">Définir les proportions pour %d appli</item>
+        <item quantity="many">Définir les proportions pour %d applis</item>
+        <item quantity="other">Définir les proportions pour %d applis</item>
+    </plurals>
+    <string name="split_ratio_help_title">Les proportions ne s’appliquent pas ?</string>
+    <string name="split_ratio_help_message">Forcez l’arrêt de l’appli concernée, puis rouvrez-la.\n\nSi cela ne fonctionne toujours pas, ajoutez l’appli au périmètre (scope) de OneLab dans LSPosed, puis forcez son arrêt et rouvrez-la.\n\nCertaines applis utilisent leur propre système de volets et peuvent rester incompatibles avec le changement de proportions. Il est déconseillé d’ajouter au périmètre des applis sensibles, comme les applis bancaires ou de paiement.</string>
+    <string name="split_ratio_status_default">Par défaut · 50:50</string>
+    <string name="split_ratio_editor_message">Saisissez les proportions des volets gauche et droit. La plage n’est pas limitée pendant la phase de test. Rouvrez l’appli pour appliquer.</string>
+    <string name="split_ratio_invalid">Les deux côtés doivent contenir un nombre supérieur à 0</string>
+
+    <!-- Format d’affichage -->
+    <string name="aspect_ratio_title">Format d’affichage par appli</string>
+    <plurals name="aspect_ratio_batch_action">
+        <item quantity="one">Définir le format pour %d appli</item>
+        <item quantity="many">Définir le format pour %d applis</item>
+        <item quantity="other">Définir le format pour %d applis</item>
+    </plurals>
+    <string name="aspect_ratio_status_inner_suffix"> · écran principal</string>
+    <string name="aspect_ratio_inner_only">Appliquer uniquement sur l’écran principal</string>
+    <string name="aspect_ratio_dialog_message">Saisissez un format, le système attribue automatiquement le grand et le petit côté</string>
+    <string name="aspect_ratio_batch_message">Le format d’affichage existant de ces applis sera remplacé.</string>
+    <string name="aspect_ratio_invalid">Saisissez deux nombres entiers positifs</string>
+
+    <!-- Température -->
+    <string name="thermal_entry_title">Contrôles thermiques cachés SDHMS</string>
+    <string name="thermal_page_title">Gestion thermique SDHMS expérimentale</string>
+    <string name="thermal_page_summary">Réglez les limites thermiques, les plafonds de performances et le comportement à 120 Hz.</string>
+    <string name="thermal_master_title">Activer l’écriture thermique SDHMS</string>
+    <string name="thermal_master_summary">Interrupteur général. Les seuils et les limites thermiques cachées ne sont modifiables que lorsqu’il est activé.</string>
+    <string name="thermal_siop_title">Contournement du plafond de performances SIOP</string>
+    <string name="thermal_siop_bypass">Contourner le plafond de performances SIOP</string>
+    <string name="thermal_siop_bypass_summary">Supprime le plafond thermique du GPU.</string>
+    <string name="thermal_cpu_release">Lever le plafond SIOP du CPU</string>
+    <string name="thermal_cpu_release_summary">Supprime le plafond thermique du CPU.</string>
+    <string name="thermal_experimental_title">Activer l’interface thermique expérimentale SDHMS</string>
+    <string name="thermal_experimental_summary">Nécessite com.sec.android.sdhms dans le périmètre (scope) LSPosed. Le hook ne prend le contrôle de la liste d’autorisation Samsung qu’après un redémarrage.</string>
+    <string name="thermal_extra_limits">Limites thermiques supplémentaires</string>
+    <string name="thermal_limit_cpu">Limite du CPU</string>
+    <string name="thermal_limit_brightness">Limite de luminosité</string>
+    <string name="thermal_limit_refresh_rate">Limite des fréquences de rafraîchissement élevées</string>
+    <string name="thermal_limit_network">Limite réseau</string>
+    <string name="thermal_delta_title">Seuil thermique personnalisé</string>
+    <string name="thermal_delta_summary">Règle le degré d’assouplissement de la gestion thermique Samsung.</string>
+    <string name="thermal_hidden_title">Contournement des limites thermiques cachées</string>
+    <string name="thermal_hidden_summary">Agit sur les protections thermiques SDHMS de la luminosité, du modem et d’autres composants</string>
+    <string name="thermal_brightness_title">Supprimer la baisse de luminosité thermique</string>
+    <string name="thermal_brightness_summary">Réduit la baisse automatique de luminosité lorsque l’appareil chauffe.</string>
+    <string name="thermal_modem_title">Supprimer le bridage thermique du modem</string>
+    <string name="thermal_modem_summary">Réduit les rétrogradations et limitations de débit du réseau mobile lorsque l’appareil chauffe.</string>
+    <string name="thermal_multiwindow_title">Conserver le multifenêtre à chaud</string>
+    <string name="thermal_multiwindow_summary">Empêche SDHMS de quitter l’écran partagé, la fenêtre contextuelle et l’image dans l’image à cause de la chaleur.</string>
+    <string name="thermal_hidden_needs_master">Les contournements de la luminosité, du modem et de SIOP nécessitent d’abord d’activer l’écriture thermique.</string>
+    <string name="thermal_enable_first">Activez d’abord l’interface thermique expérimentale SDHMS</string>
+    <string name="thermal_write_rejected">SDHMS a refusé l’écriture. Vérifiez le périmètre, le redémarrage et la compatibilité de l’appareil</string>
+    <string name="thermal_flag_write_rejected">SDHMS a refusé d’écrire l’indicateur de limite</string>
+
+    <!-- Plage de fréquence du GPU (expérimental) -->
+    <string name="gpu_range_title">Contrôle de la fréquence du GPU</string>
+    <string name="gpu_range_summary">Limite en continu les fréquences minimale et maximale du GPU.</string>
+    <string name="gpu_range_pending">Enregistré ; en attente de la mise à jour de l’état</string>
+    <string name="gpu_range_disabled">Non activé</string>
+    <string name="gpu_range_save_failed">Impossible d’enregistrer la plage de fréquence</string>
+    <string name="gpu_range_active">Actif</string>
+    <string name="gpu_range_unavailable">Impossible de lire les fréquences du GPU de cet appareil pour le moment</string>
+    <string name="gpu_range_locked">Verrouillé à %1$d MHz</string>
+    <string name="gpu_range_value">%1$d - %2$d MHz</string>
+
+    <!-- Marge thermique des jeux -->
+    <string name="game_heat_title">Marge thermique des jeux</string>
+    <string name="game_heat_page_summary">allow_more_heat_value global et par jeu.</string>
+    <string name="game_heat_global_title">Marge thermique globale des jeux</string>
+    <string name="game_heat_global_summary">Écrit la valeur globale allow_more_heat_value de Game Booster / GOS. 30 = +3,0 °C.</string>
+    <string name="game_heat_global_dialog_title">Marge thermique globale</string>
+    <string name="game_heat_per_game_title">Marge thermique par jeu</string>
+    <string name="game_heat_per_game_summary">Modifie allow_more_heat_value</string>
+    <string name="game_heat_package_hint">Par exemple com.tencent.tmgp.pubgmhd</string>
+    <string name="game_heat_write">Écrire la valeur actuelle</string>
+    <string name="game_heat_read">Lire le jeu actuel</string>
+    <string name="game_heat_package_required">Saisissez le nom de paquet du jeu</string>
+    <string name="game_heat_reading">Lecture de %1$s…</string>
+    <string name="game_heat_writing">Écriture de %1$s = %2$d…</string>
+    <string name="game_heat_read_failed">Échec de la lecture : %1$s</string>
+    <string name="game_heat_write_failed">Échec de l’écriture : %1$s</string>
+    <string name="game_heat_read_no_data">Échec de la lecture : GOS n’a renvoyé aucune donnée. Vérifiez que le nom de paquet existe et que le périmètre GOS est actif.</string>
+    <string name="game_heat_read_missing_value">Une réponse a été renvoyée, mais sans allow_more_heat_value :\n%1$s</string>
+    <string name="game_heat_read_result">Actuel : %1$s\nallow_more_heat_value=%2$d, environ +%3$s °C\nperformance_mode=%4$d\ncustom_siop_mode=%5$s</string>
+    <string name="game_heat_not_returned">non renvoyé</string>
+    <string name="game_heat_parse_failed">Échec de l’analyse : %1$s\nRéponse brute : %2$s</string>
+    <string name="game_heat_write_rejected">Échec de l’écriture : GOS a refusé ou n’a rien renvoyé. Vérifiez que le périmètre GOS est actif.</string>
+    <string name="game_heat_write_result">Écrit : %1$s\nallow_more_heat_value=%2$d, environ +%3$s °C\nRéponse de GOS : %4$s</string>
+    <string name="game_heat_write_unconfirmed">Appel effectué, mais relisez la valeur pour confirmer : %1$s\nallow_more_heat_value=%2$d, environ +%3$s °C\nRéponse de GOS : %4$s</string>
+    <string name="game_heat_dialog_message">Saisissez une valeur de 0.0 à 6.0, en °C</string>
+    <string name="game_heat_range_invalid">Saisissez une valeur de 0.0 à 6.0</string>
+    <string name="game_heat_not_a_number">Saisissez un nombre</string>
+
+    <!-- Vitesse de traitement -->
+    <string name="processing_speed_title">Vitesse de traitement améliorée</string>
+    <string name="processing_speed_summary">N’agit pas sur les performances en jeu.</string>
+    <string name="processing_speed_optimized">Optimisée</string>
+    <string name="processing_speed_optimized_summary">Équilibre la vitesse de traitement et la consommation</string>
+    <string name="processing_speed_high">Élevée</string>
+    <string name="processing_speed_high_summary">Accélère les tâches quotidiennes et en arrière-plan</string>
+    <string name="processing_speed_maximum">Maximale</string>
+    <string name="processing_speed_maximum_summary">Utilise la vitesse de traitement la plus élevée, la consommation augmente aussi</string>
+    <string name="processing_speed_native_tile">Tuile native</string>
+    <string name="processing_speed_open_native">Ouvrir la page native</string>
+    <string name="processing_speed_native_opened">Tentative d’ouverture de la page native effectuée</string>
+    <string name="processing_speed_native_open_failed">Ouverture impossible. Activez d’abord les composants ou l’accès root</string>
+
+    <!-- Alimentation directe -->
+    <string name="pass_through_title">Alimentation directe USB PD</string>
+    <string name="pass_through_summary">Une tuile peut être ajoutée aux réglages rapides. Nécessite un chargeur Samsung Super Fast Charging de 25 W ou plus.</string>
+
+    <!-- GOS -->
+    <string name="gos_bind_failed">Connexion à GOS impossible : la liaison au service a échoué.</string>
+    <string name="gos_timeout">Délai de connexion à GOS dépassé.</string>
+    <string name="gos_call_failed">Échec de l’appel à GOS : %1$s</string>
+
+    <!-- Diagnostic -->
+    <string name="diagnostics_title">Diagnostic et retours</string>
+    <string name="diagnostics_summary">Reproduisez le problème et générez un rapport expurgé à joindre à une issue GitHub.</string>
+    <string name="diagnostics_start">Démarrer l’enregistrement</string>
+    <string name="diagnostics_stop">Arrêter l’enregistrement</string>
+    <string name="diagnostics_generate">Générer et partager</string>
+    <string name="diagnostics_started">Enregistrement démarré, reproduisez le problème</string>
+    <string name="diagnostics_stopped">Enregistrement arrêté, le rapport peut être généré</string>
+    <string name="diagnostics_generating">Génération du rapport…</string>
+    <string name="diagnostics_generated">%1$s généré</string>
+    <string name="diagnostics_saved_to">Enregistré dans %1$s</string>
+    <string name="diagnostics_generate_failed">Échec de la génération : %1$s</string>
+    <string name="diagnostics_generate_failed_toast">Échec de la génération du rapport de diagnostic</string>
+    <string name="diagnostics_cleared">Enregistrement de diagnostic effacé</string>
+    <string name="diagnostics_report_subject">Rapport de diagnostic OneLab</string>
+    <string name="diagnostics_share_chooser">Partager le rapport de diagnostic</string>
+    <string name="diagnostics_status_recording">Enregistrement de l’environnement de reproduction en cours</string>
+    <string name="diagnostics_status_stopped">Enregistrement arrêté, le rapport peut être généré</string>
+    <string name="diagnostics_status_existing">Rapport existant : %1$s</string>
+    <string name="diagnostics_status_idle">L’enregistrement n’a pas encore démarré</string>
+    <string name="diagnostics_download_path">Download/OneLab/%1$s</string>
+    <string name="qishui_music_title">Soda Music sur écran pliant</string>
+    <string name="qishui_music_version_notice">Testé uniquement avec la version 20.7.0 ; les autres versions peuvent ne pas fonctionner</string>
+    <string name="info_bubble_content_description">Afficher les informations</string>
+    <string name="split_image_fullscreen_title">Médias en plein écran en affichage fractionné</string>
+    <string name="split_image_fullscreen_page_title">Médias en plein écran en affichage fractionné</string>
+    <string name="thermal_hard_bypass_title">Contournement thermique bas niveau</string>
+    <string name="thermal_hard_bypass_summary">Réduit les limites thermiques bas niveau sur les performances CPU/GPU et la fréquence de rafraîchissement des jeux, avec rétablissement automatique en cas de surchauffe. Accès root requis.</string>
+    <string name="thermal_hard_bypass_confirm_title">Activer le contournement thermique bas niveau ?</string>
+    <string name="thermal_hard_bypass_confirm_message">Cette option arrête thermal-engine et désactive les zones thermiques liées aux performances. Elles sont rétablies automatiquement lorsque la batterie atteint 45 °C ou que la jonction CPU/GPU/DDR atteint 100 °C, ainsi qu’à la désactivation de l’option.</string>
+    <string name="thermal_hard_bypass_confirm_action">Activer</string>
+    <string name="thermal_hard_bypass_working">Changement de l’état thermique bas niveau…</string>
+    <string name="thermal_hard_bypass_active">Actif : %1$s</string>
+    <string name="thermal_hard_bypass_inactive">Inactif : %1$s</string>
+    <string name="thermal_hard_bypass_failed">Échec de l’opération. Vérifiez que l’accès root est accordé.</string>
+    <string name="gos_vrr_120_title">Maintenir les jeux GOS à 120 Hz</string>
+    <string name="gos_vrr_120_summary">Relève à 120 Hz les faibles fréquences demandées par GOS ; peut augmenter la consommation et la chauffe.</string>
+</resources>

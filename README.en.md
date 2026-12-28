@@ -2,6 +2,7 @@
   <a href="README.md"><img alt="简体中文" src="https://img.shields.io/badge/简体中文-0969da"></a>
   <a href="README.zh-TW.md"><img alt="繁體中文" src="https://img.shields.io/badge/繁體中文-6f42c1"></a>
   <a href="README.en.md"><img alt="English" src="https://img.shields.io/badge/English-1f883d"></a>
+  <a href="README.fr.md"><img alt="Français" src="https://img.shields.io/badge/Français-d1242f"></a>
 </p>
 
 # OneLab
@@ -95,7 +96,7 @@ versions, so they will not behave identically on every device.
 
 ## Language
 
-OneLab supports Simplified Chinese, Traditional Chinese, English, and Korean.
+OneLab supports Simplified Chinese, Traditional Chinese, English, Korean, and French.
 
 To read the app in English, use the per-app language preference of Android 13+:
 **Settings › Apps › OneLab › Language**, or the **Language** entry on the OneLab

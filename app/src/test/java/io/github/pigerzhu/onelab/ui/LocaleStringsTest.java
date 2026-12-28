@@ -25,12 +25,12 @@ import org.w3c.dom.Node;
 import org.w3c.dom.NodeList;
 
 /**
- * Keeps the four shipped languages structurally in sync. The default resource set is
+ * Keeps the five shipped languages structurally in sync. The default resource set is
  * Simplified Chinese; app_name intentionally exists only there.
  */
 public final class LocaleStringsTest {
     private static final String[] LOCALE_DIRS =
-            {"values", "values-en", "values-zh-rTW", "values-ko"};
+            {"values", "values-en", "values-zh-rTW", "values-ko", "values-fr"};
     private static final Set<String> DEFAULT_ONLY_KEYS = Set.of("app_name");
     private static final Pattern FORMAT_ARGUMENT = Pattern.compile("%\\d+\\$[sdf]");
 
